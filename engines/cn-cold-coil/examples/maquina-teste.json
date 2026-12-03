@@ -1,0 +1,36 @@
+{
+  "refrigerant": "R404A",
+  "superheat_k": 8,
+  "subcooling_k": 3,
+  "atmospheric_pressure_pa": 101325,
+  "compressor": {
+    "range_c": [-37, -18, 38, 60],
+    "mass_flow_kg_s": [0.078, 0.0008, 0, 0, 0, 0, 0, 0, 0, 0],
+    "power_w": [4500, 0, 30, 0, 0, 0, 0, 0, 0, 0],
+    "power_to_refrigerant_fraction": 0.85
+  },
+  "evaporator": {
+    "ua_w_k": 900,
+    "inlet_rh": 0.85,
+    "airflow_m3h": 4000,
+    "air_drop_pa": 90,
+    "fan": {
+      "count": 2,
+      "curve": [[500, 160], [1800, 112], [3000, 30], [3300, 0]],
+      "external_drop_at_rated_pa": 20,
+      "power_per_fan_w": 160
+    }
+  },
+  "condenser": {
+    "ua_w_k": 1800,
+    "inlet_rh": 0.50,
+    "airflow_m3h": 5200,
+    "air_drop_pa": 80,
+    "fan": {
+      "count": 2,
+      "curve": [[500, 200], [1800, 146], [3200, 42], [3700, 0]],
+      "external_drop_at_rated_pa": 20,
+      "power_per_fan_w": 220
+    }
+  }
+}

@@ -1,0 +1,5 @@
+[
+  {"id": "teste-central", "chamber_c": -18, "ambient_c": 35},
+  {"id": "teste-ambiente-menor", "chamber_c": -18, "ambient_c": 32},
+  {"id": "teste-limite", "chamber_c": -18, "ambient_c": 65}
+]
